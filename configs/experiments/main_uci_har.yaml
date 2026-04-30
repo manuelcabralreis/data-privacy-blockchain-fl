@@ -1,0 +1,17 @@
+experiment_name: main_uci_har_fedavg_mvp
+
+defaults: configs/defaults.yaml
+dataset: configs/datasets/uci_har.yaml
+
+method:
+  name: fedavg
+
+training:
+  rounds: 20
+  local_epochs: 1
+  batch_size: 32
+  learning_rate: 0.001
+
+federated:
+  client_fraction: 0.3
+  min_clients: 5

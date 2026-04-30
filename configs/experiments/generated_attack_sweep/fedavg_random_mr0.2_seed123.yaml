@@ -1,0 +1,20 @@
+experiment_name: attack_sweep_uci_har
+defaults: configs/defaults.yaml
+dataset: configs/datasets/uci_har.yaml
+seed: 123
+method:
+  name: fedavg
+training:
+  rounds: 20
+  local_epochs: 1
+  batch_size: 32
+  learning_rate: 0.001
+federated:
+  client_fraction: 0.3
+  min_clients: 5
+attacks:
+  enabled: true
+  type: random
+  malicious_ratio: 0.2
+  scale_factor: 5.0
+  noise_std: 0.1

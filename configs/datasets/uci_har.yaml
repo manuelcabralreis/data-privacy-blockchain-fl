@@ -1,0 +1,11 @@
+name: uci_har
+root: data/raw/UCI_HAR/UCI HAR Dataset
+processed_root: data/processed/uci_har
+splits_root: data/splits/uci_har
+
+num_classes: 6
+input_channels: 9
+sequence_length: 128
+
+partition:
+  mode: natural_subject

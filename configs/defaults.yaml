@@ -1,0 +1,20 @@
+seed: 1
+device: cpu
+
+training:
+  rounds: 20
+  local_epochs: 1
+  batch_size: 32
+  learning_rate: 0.001
+  optimizer: adam
+
+federated:
+  client_fraction: 0.3
+  min_clients: 5
+
+aggregation:
+  method: fedavg
+
+logging:
+  save_checkpoints: false
+  save_round_metrics: true

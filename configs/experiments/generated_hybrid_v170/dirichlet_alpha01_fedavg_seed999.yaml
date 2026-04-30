@@ -1,0 +1,55 @@
+seed: 999
+device: cpu
+
+training:
+  rounds: 20
+  local_epochs: 1
+  batch_size: 32
+  learning_rate: 0.001
+  optimizer: adam
+
+federated:
+  client_fraction: 0.3
+  min_clients: 5
+
+aggregation:
+  method: fedavg
+  trust_alpha: 4.0
+  w_min: 0.01
+  w_max: 0.45
+  trim_ratio: 0.1
+
+logging:
+  save_checkpoints: false
+  save_round_metrics: true
+
+experiment_name: hybrid_v170
+defaults: configs/defaults.yaml
+dataset: configs/datasets/uci_har.yaml
+
+method:
+  name: fedavg
+
+attacks:
+  enabled: true
+  type: sign_flip
+  malicious_ratio: 0.4
+  scale_factor: 5.0
+  noise_std: 0.01
+
+energy:
+  enabled: false
+
+dataset_overrides:
+  partition:
+    mode: dirichlet
+    num_clients: 30
+    alpha: 0.1
+    min_size: 10
+
+trust:
+  tau0: 0.8
+  tau_min: 0.05
+  tau_max: 1.0
+  beta: 0.35
+  kappa: 4.0

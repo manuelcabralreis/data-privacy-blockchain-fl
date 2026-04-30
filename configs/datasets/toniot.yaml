@@ -1,0 +1,7 @@
+name: toniot
+root: data/raw/TON_IoT
+train_test_root: data/raw/TON_IoT/Train_Test_datasets
+readme_path: data/raw/TON_IoT/ReadMe.pdf
+
+processed_root: data/processed/toniot
+splits_root: data/splits/toniot

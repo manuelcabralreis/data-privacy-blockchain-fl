@@ -1,0 +1,14 @@
+\begin{table}
+\caption{Energy-aware participation under increasing energy stress (trust-aware, sign-flip attack, malicious ratio 0.4).}
+\label{tab:energy_stress_v151}
+\begin{tabular}{lrrrrrrrrrrr}
+\toprule
+Scenario & Runs & Accuracy & Macro-F1 & Balanced accuracy & Loss & Final avg energy & Final depleted clients & Avg selected clients & Min selected clients & Accuracy gain vs Off & Macro-F1 gain vs Off \\
+\midrule
+Off & 3 & 0.786 ± 0.073 & 0.768 ± 0.089 & 0.780 ± 0.075 & 0.690 ± 0.303 & - & 0.0 & 9.00 & 9.00 & +0.000 & +0.000 \\
+Mild & 3 & 0.786 ± 0.073 & 0.768 ± 0.089 & 0.780 ± 0.075 & 0.690 ± 0.303 & 52.0 & 0.0 & 9.00 & 9.00 & +0.000 & +0.000 \\
+Moderate & 3 & 0.813 ± 0.043 & 0.806 ± 0.047 & 0.811 ± 0.047 & 0.669 ± 0.323 & 10.0 & 14.3 & 9.00 & 9.00 & +0.027 & +0.038 \\
+Severe & 3 & 0.813 ± 0.020 & 0.804 ± 0.022 & 0.808 ± 0.022 & 0.622 ± 0.210 & 0.8 & 28.0 & 8.88 & 6.67 & +0.027 & +0.036 \\
+\bottomrule
+\end{tabular}
+\end{table}

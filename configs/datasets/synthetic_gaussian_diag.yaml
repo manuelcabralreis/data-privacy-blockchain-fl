@@ -1,0 +1,18 @@
+name: synthetic_gaussian
+root: synthetic
+
+num_classes: 2
+input_channels: 1
+sequence_length: 16
+
+n_samples: 12000
+n_features: 16
+class_sep: 2.5
+noise_std: 0.8
+imbalance_ratio: 0.5
+
+partition:
+  mode: dirichlet
+  num_clients: 30
+  alpha: 1.0
+  min_size: 20

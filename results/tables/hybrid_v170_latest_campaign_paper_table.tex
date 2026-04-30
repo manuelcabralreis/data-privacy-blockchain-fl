@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{Final global performance under sign-flip attacks with malicious ratio $0.4$ and partial participation (9/30 clients). Results are reported as mean $\pm$ standard deviation across three random seeds.}
+\label{tab:dirichlet_robustness_v170}
+\begin{tabular}{llcc}
+\toprule
+\textbf{Partition} & \textbf{Method} & \textbf{Accuracy} & \textbf{Macro-F1} \\
+\midrule
+Dirichlet ($\alpha=0.1$) & FedAvg & $0.2342 $\pm$ 0.1217$ & $0.1184 $\pm$ 0.1238$ \\
+Dirichlet ($\alpha=0.1$) & Trust-aware & $\mathbf{0.3679 $\pm$ 0.2141}$ & $\mathbf{0.2483 $\pm$ 0.2182}$ \\
+Dirichlet ($\alpha=0.1$) & Hybrid & $0.3609 $\pm$ 0.1948$ & $0.2351 $\pm$ 0.1695$ \\
+\midrule
+Dirichlet ($\alpha=1.0$) & FedAvg & $0.3755 $\pm$ 0.1356$ & $0.2488 $\pm$ 0.1270$ \\
+Dirichlet ($\alpha=1.0$) & Trust-aware & $0.4530 $\pm$ 0.1645$ & $0.3231 $\pm$ 0.1671$ \\
+Dirichlet ($\alpha=1.0$) & Hybrid & $\mathbf{0.5217 $\pm$ 0.0698}$ & $\mathbf{0.3980 $\pm$ 0.0746}$ \\
+\bottomrule
+\end{tabular}
+\end{table}

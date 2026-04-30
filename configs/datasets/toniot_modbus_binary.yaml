@@ -1,0 +1,22 @@
+name: toniot
+root: data/raw/TON_IoT
+
+csv_path: data/raw/TON_IoT/Train_Test_datasets/Train_Test_IoT_dataset/Train_Test_IoT_Modbus.csv
+label_col: label
+drop_cols:
+  - date
+  - time
+  - type
+
+processed_root: data/processed/toniot_modbus_binary
+splits_root: data/splits/toniot_modbus_binary
+
+num_classes: 2
+input_channels: 1
+sequence_length: 4
+
+partition:
+  mode: dirichlet
+  num_clients: 30
+  alpha: 1.0
+  min_size: 10

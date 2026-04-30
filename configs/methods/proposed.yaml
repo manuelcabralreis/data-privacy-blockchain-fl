@@ -1,0 +1,24 @@
+aggregation:
+  method: proposed
+  w_min: 0.02
+  w_max: 0.35
+  trust_alpha: 1.5
+
+trust:
+  enabled: true
+  tau0: 0.8
+  tau_min: 0.1
+  beta: 0.2
+  kappa: 1.0
+  history_window: 5
+  phi_threshold: 0.6
+
+energy:
+  enabled: true
+  gamma: 1.2
+
+blockchain:
+  enabled: true
+  metadata_size_bytes: 256
+  round_commitment_bytes: 512
+  latency_per_tx_ms: 10

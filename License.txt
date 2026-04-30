@@ -1,0 +1,33 @@
+
+---
+
+### 4. Escolher licenças
+
+Sugestão simples:
+
+- **Código:** MIT License.
+- **Resultados agregados / tabelas / logs:** CC BY 4.0.
+
+Se quiseres ser mais conservador:
+- código: Apache-2.0;
+- dados/resultados: CC BY 4.0.
+
+---
+
+### 5. Criar `CITATION.cff`
+
+Exemplo:
+
+```yaml
+cff-version: 1.2.0
+title: "Data and Code for [Full Article Title]"
+message: "If you use this repository, please cite the associated article and this archived release."
+type: software
+authors:
+  - family-names: Reis
+    given-names: Manuel José Cabral dos Santos
+    orcid: "https://orcid.org/0000-0002-8872-5721"
+version: "1.0.0"
+date-released: "2026-04-30"
+license: MIT
+repository-code: "https://github.com/[username]/article-data-privacy-blockchain-fl"

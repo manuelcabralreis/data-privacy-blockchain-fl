@@ -1,0 +1,49 @@
+experiment_name: synthetic_diag_clean
+
+seed: 42
+
+dataset: configs/datasets/synthetic_gaussian_binary.yaml
+
+dataset_overrides:
+  n_samples: 12000
+  n_features: 16
+  class_sep: 2.5
+  noise_std: 0.8
+  imbalance_ratio: 0.5
+  partition:
+    mode: dirichlet
+    num_clients: 30
+    alpha: 1.0
+    min_size: 20
+
+model:
+  name: cnn1d
+  input_channels: 1
+  num_classes: 2
+  sequence_length: 16
+  conv_channels: [32, 64]
+  kernel_sizes: [3, 3]
+  hidden_dim: 128
+  dropout: 0.2
+
+training:
+  local_epochs: 2
+  batch_size: 64
+  lr: 0.001
+  weight_decay: 0.0001
+  optimizer: adam
+
+federation:
+  num_rounds: 20
+  clients_per_round: 9
+
+method:
+  name: fedavg
+
+attacks:
+  enabled: false
+  type: sign_flip
+  malicious_ratio: 0.0
+
+energy:
+  enabled: false

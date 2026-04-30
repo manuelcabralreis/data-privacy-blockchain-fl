@@ -1,0 +1,8 @@
+{
+  "run_id": "main_uci_har_fedavg_mvp_20260429_104526",
+  "final_round": 20,
+  "final_global_accuracy": 0.9066927210552027,
+  "final_global_loss": 0.3556276546653795,
+  "num_clients": 30,
+  "num_rounds": 20
+}

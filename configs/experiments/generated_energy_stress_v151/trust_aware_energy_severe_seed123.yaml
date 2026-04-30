@@ -1,0 +1,36 @@
+experiment_name: energy_stress_v151
+defaults: configs/defaults.yaml
+dataset: configs/datasets/uci_har.yaml
+seed: 123
+method:
+  name: trust_aware
+training:
+  rounds: 20
+  local_epochs: 1
+  batch_size: 32
+  learning_rate: 0.001
+federated:
+  client_fraction: 0.3
+  min_clients: 5
+attacks:
+  enabled: true
+  type: sign_flip
+  malicious_ratio: 0.4
+  scale_factor: 5.0
+  noise_std: 0.01
+aggregation:
+  trust_alpha: 4.0
+  w_min: 0.01
+  w_max: 0.45
+trust:
+  tau0: 0.8
+  tau_min: 0.05
+  tau_max: 1.0
+  beta: 0.35
+  kappa: 4.0
+energy:
+  enabled: true
+  scenario: severe
+  initial_budget: 60.0
+  cost_per_round: 10.0
+  min_energy_to_participate: 10.0

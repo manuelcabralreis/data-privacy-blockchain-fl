@@ -1,0 +1,39 @@
+experiment_name: synthetic_v191
+seed: 999
+method:
+  name: hybrid_trust_trimmed_mean
+dataset_overrides:
+  partition:
+    mode: dirichlet
+    num_clients: 30
+    alpha: 0.1
+    min_size: 20
+defaults: configs/defaults.yaml
+dataset: configs/datasets/synthetic_gaussian_diag.yaml
+training:
+  rounds: 20
+  local_epochs: 1
+  batch_size: 32
+  learning_rate: 0.001
+federated:
+  client_fraction: 0.3
+  min_clients: 5
+attacks:
+  enabled: true
+  type: sign_flip
+  malicious_ratio: 0.4
+  scale_factor: 5.0
+  noise_std: 0.01
+energy:
+  enabled: false
+aggregation:
+  trust_alpha: 4.0
+  w_min: 0.01
+  w_max: 0.45
+  trim_ratio: 0.1
+trust:
+  tau0: 0.8
+  tau_min: 0.05
+  tau_max: 1.0
+  beta: 0.35
+  kappa: 4.0
